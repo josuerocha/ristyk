@@ -1,0 +1,147 @@
+.lookbook-section {
+  background-color: var(--background);
+  overflow: hidden;
+}
+
+.lookbook-header {
+  margin-bottom: 5rem;
+  text-align: center;
+}
+
+.lookbook-header p {
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.lookbook-header h2 {
+  font-size: 2.2rem;
+  letter-spacing: 0.1em;
+}
+
+/* Staggered Grid Layout */
+.lookbook-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.lookbook-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.lookbook-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lookbook-item:hover img {
+  transform: scale(1.05);
+}
+
+.lookbook-caption {
+  margin-top: 1rem;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Positioning lookbook pieces asymmetrically */
+.lookbook-item.item-1 {
+  grid-column: span 5;
+  height: 600px;
+}
+
+.lookbook-item.item-2 {
+  grid-column: span 7;
+  height: 400px;
+  margin-top: 100px;
+}
+
+.lookbook-item.item-3 {
+  grid-column: span 7;
+  height: 500px;
+  margin-bottom: 80px;
+}
+
+.lookbook-item.item-4 {
+  grid-column: span 5;
+  height: 650px;
+}
+
+/* Editorial quote/text panel */
+.lookbook-text-panel {
+  grid-column: span 12;
+  text-align: center;
+  padding: 8rem 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.lookbook-quote {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: var(--font-weight-light);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+}
+
+.lookbook-author {
+  font-family: var(--font-primary);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+  .lookbook-item.item-1,
+  .lookbook-item.item-2,
+  .lookbook-item.item-3,
+  .lookbook-item.item-4 {
+    grid-column: span 6;
+    height: 450px;
+    margin: 0;
+  }
+  
+  .lookbook-text-panel {
+    padding: 4rem 0;
+  }
+  
+  .lookbook-quote {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .lookbook-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  
+  .lookbook-item.item-1,
+  .lookbook-item.item-2,
+  .lookbook-item.item-3,
+  .lookbook-item.item-4 {
+    grid-column: span 1;
+    height: 400px;
+  }
+  
+  .lookbook-quote {
+    font-size: 1.4rem;
+  }
+}

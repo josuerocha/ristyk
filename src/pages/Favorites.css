@@ -1,0 +1,33 @@
+.favorites-page {
+  padding-top: calc(var(--header-height) + 3rem);
+  padding-bottom: 8rem;
+  min-height: 100vh;
+}
+
+.favorites-header {
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 2rem;
+  margin-bottom: 3rem;
+}
+
+.favorites-header h1 {
+  font-size: 2.2rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.favorites-empty {
+  text-align: center;
+  padding: 6rem 0;
+}
+
+.favorites-empty h2 {
+  font-size: 1.2rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.favorites-empty p {
+  margin-bottom: 2.5rem;
+  color: var(--text-muted);
+}

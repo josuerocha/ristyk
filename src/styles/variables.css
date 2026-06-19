@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Fonts */
+  --font-primary: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+
+  /* Layout */
+  --header-height: 80px;
+  --container-max-width: 1440px;
+  --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: all 0.2s ease;
+  
+  /* Shared Colors */
+  --color-gold: #c5a880;
+  --color-gold-hover: #b0936b;
+  --danger: #ff4d4d;
+  --success: #2ec4b6;
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Default Light Mode Colors */
+  --background: #ffffff;
+  --background-rgb: 255, 255, 255;
+  --text-primary: #000000;
+  --text-secondary: #5a5a5a;
+  --text-muted: #8e8e93;
+  --bg-secondary: #f8f8f9;
+  --bg-tertiary: #f1f1f2;
+  --border-color: #e5e5ea;
+  --border-focus: #000000;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.08);
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(0, 0, 0, 0.06);
+}
+
+/* Dark Mode Colors override */
+:root.theme-dark {
+  --background: #0a0a0a;
+  --background-rgb: 10, 10, 10;
+  --text-primary: #ffffff;
+  --text-secondary: #aeaeae;
+  --text-muted: #636366;
+  --bg-secondary: #121212;
+  --bg-tertiary: #1c1c1e;
+  --border-color: #222222;
+  --border-focus: #ffffff;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.7);
+  --glass-bg: rgba(10, 10, 10, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.06);
+}

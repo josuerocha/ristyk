@@ -1,0 +1,217 @@
+.admin-page {
+  padding-top: calc(var(--header-height) + 3rem);
+  padding-bottom: 8rem;
+  min-height: 100vh;
+}
+
+.admin-header {
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 2rem;
+  margin-bottom: 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.admin-header h1 {
+  font-size: 2.2rem;
+  letter-spacing: 0.05em;
+}
+
+/* Tabs Bar */
+.admin-tabs {
+  display: flex;
+  gap: 2rem;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 3rem;
+}
+
+.admin-tab-btn {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  padding: 1rem 0;
+  position: relative;
+  transition: var(--transition-fast);
+}
+
+.admin-tab-btn:hover, .admin-tab-btn.active {
+  color: var(--text-primary);
+}
+
+.admin-tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--text-primary);
+}
+
+/* Products Management Layout */
+.admin-products-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.admin-panel-box {
+  border: 1px solid var(--border-color);
+  padding: 2.5rem;
+  background-color: var(--bg-secondary);
+}
+
+.admin-panel-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.8rem;
+}
+
+/* Products Table List */
+.admin-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border-color);
+  background-color: var(--background);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-table th, .admin-table td {
+  padding: 1.2rem;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.85rem;
+}
+
+.admin-table th {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.admin-table td img {
+  width: 40px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.admin-table tr:hover {
+  background-color: var(--bg-secondary);
+}
+
+.admin-action-btn {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--border-color);
+  margin-right: 0.5rem;
+  transition: var(--transition-fast);
+}
+
+.admin-action-btn:hover {
+  border-color: var(--text-primary);
+}
+
+.admin-action-btn.delete {
+  color: var(--danger);
+  border-color: rgba(255, 77, 77, 0.2);
+}
+
+.admin-action-btn.delete:hover {
+  background-color: var(--danger);
+  color: #ffffff;
+  border-color: var(--danger);
+}
+
+/* Form Chip Toggles */
+.form-checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.form-checkbox-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.form-checkbox-label:hover {
+  border-color: var(--text-primary);
+}
+
+.form-checkbox-label.active {
+  background-color: var(--text-primary);
+  color: var(--background);
+  border-color: var(--text-primary);
+}
+
+.form-checkbox-label input {
+  display: none;
+}
+
+/* Orders view inside admin */
+.admin-order-details-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(5px);
+  z-index: 1200;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.admin-order-modal-card {
+  width: 100%;
+  max-width: 600px;
+  background-color: var(--background);
+  border: 1px solid var(--border-color);
+  padding: 3rem;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.admin-order-modal-close {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  cursor: pointer;
+}
+
+/* Responsiveness */
+@media (max-width: 1100px) {
+  .admin-products-layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}

@@ -1,0 +1,124 @@
+.product-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: var(--transition-smooth);
+}
+
+.product-card-media {
+  position: relative;
+  width: 100%;
+  padding-bottom: 125%; /* 4:5 Aspect Ratio for fashion editorial */
+  overflow: hidden;
+  background-color: var(--bg-secondary);
+}
+
+.product-card-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+  z-index: 1;
+}
+
+.product-card-img.secondary {
+  opacity: 0;
+  z-index: 2;
+}
+
+.product-card-badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background-color: var(--text-primary);
+  color: var(--background);
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.8rem;
+  z-index: 3;
+}
+
+.product-card-fav-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(5px);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  transition: var(--transition-fast);
+}
+
+.product-card-fav-btn:hover {
+  transform: scale(1.1);
+  background-color: var(--text-primary);
+  color: var(--background);
+}
+
+.product-card-fav-btn.active {
+  color: var(--danger);
+}
+
+.product-card-fav-btn.active:hover {
+  color: #ffffff;
+  background-color: var(--danger);
+  border-color: var(--danger);
+}
+
+.product-card-info {
+  padding: 1.25rem 0;
+}
+
+.product-card-brand {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.15em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+.product-card-name {
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  font-weight: var(--font-weight-regular);
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-card-price {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: var(--font-weight-medium);
+  color: var(--text-primary);
+}
+
+/* Hover triggers */
+.product-card:hover .product-card-img.secondary {
+  opacity: 1;
+}
+
+.product-card:hover .product-card-img:not(.secondary) {
+  transform: scale(1.03);
+}
+
+.product-card:hover .product-card-img.secondary {
+  transform: scale(1.03);
+}
